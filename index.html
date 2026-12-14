@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cazadores de mitos viajeros · ¿Reservamos los hoteles como creemos?</title>
+  <meta name="description" content="Reportaje visual con 119.390 reservas hoteleras de Portugal (2015-2017) que somete a prueba tres creencias muy extendidas sobre cómo reservamos nuestros hoteles.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Navegación de progreso discreta -->
+  <div class="progress" aria-hidden="true"><div class="progress__bar" id="progressBar"></div></div>
+  <nav class="dots" aria-label="Progreso del reportaje">
+    <a href="#portada" class="dots__item" data-dot="portada"><span>Portada</span></a>
+    <a href="#mito1" class="dots__item" data-dot="mito1"><span>Mito 1 · Antelación</span></a>
+    <a href="#mito2" class="dots__item" data-dot="mito2"><span>Mito 2 · Precio</span></a>
+    <a href="#mito3" class="dots__item" data-dot="mito3"><span>Mito 3 · Canal</span></a>
+    <a href="#cierre" class="dots__item" data-dot="cierre"><span>Veredicto</span></a>
+  </nav>
+
+  <!-- ============================ PORTADA ============================ -->
+  <header class="hero" id="portada" data-scene="portada">
+    <!-- Fotografía editorial (ver CAZA.fotos en js/main.js): pendiente de generar -->
+    <img class="hero__photo" data-foto="portada" alt="">
+    <div class="hero__graphic graphic" aria-hidden="true"></div>
+    <div class="hero__content">
+      <p class="kicker">Reportaje visual · Datos de 119.390 reservas hoteleras</p>
+      <h1 class="hero__title">Cazadores de&nbsp;mitos viajeros</h1>
+      <p class="hero__lead">¿Son ciertas las creencias sobre cómo se reservan las vacaciones?</p>
+      <p class="hero__intro">
+        Dos hoteles de Portugal —un <em>resort</em> en el Algarve y un hotel urbano
+        en Lisboa— dejaron sobre la mesa <strong>119.390 reservas</strong> con
+        llegada prevista entre el 1 de julio de 2015 y el 31 de agosto de 2017.
+        Las hemos analizado una por una para someter a prueba tres creencias que
+        se dan por ciertas cuando reservamos. 
+      </p>
+      <p class="hero__hint" aria-hidden="true">Baja para empezar a desmitificar ↓</p>
+    </div>
+  </header>
+
+  <!-- ============================ MITO 1 ============================ -->
+  <section class="scrolly" id="mito1" data-scene="mito1">
+    <div class="scrolly__graphic">
+      <div class="graphic" aria-hidden="true"></div>
+    </div>
+    <div class="scrolly__steps">
+      <article class="step">
+        <img class="interludio" data-foto="mito1" alt="">
+        <p class="step__tag">Mito nº 1</p>
+        <h2 class="step__title">«Reservar con mucha antelación garantiza que harás el viaje»</h2>
+        <p>
+          Parece la reserva seria, la que está atada. Pero los datos dicen lo
+          contrario: quien reserva con menos de 30 días de margen cancela un
+          <strong>18,9 %</strong> de las veces, y quien lo hace con más de 200
+          días, un <strong>59,4 %</strong>.
+        </p>
+      </article>
+
+      <article class="step step--verdict">
+        <p class="verdict">Mito <span class="verdict__no">desmontado</span></p>
+        <p>
+          Reservar con mucha antelación no garantiza el viaje: es justo cuando
+          más se cancela. La anticipación deja tiempo a los imprevistos y a los
+          cambios de planes.
+        </p>
+
+        <p class="step__note">
+
+          Y se cumple en ambos hoteles: en el urbano de Lisboa, las reservas con
+          más de 200 días cancelan un <strong>66,7 %</strong> (frente al 22,8 %
+          de última hora); en el <em>resort</em> del Algarve, un
+          <strong>42,6 %</strong> (frente al 13,1 %). Las reservas que se
+          cancelaron se hicieron, de mediana, <strong>113 días</strong> antes de
+          la llegada; las que se consumaron, <strong>47</strong>.
+
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============================ MITO 2 ============================ -->
+  <section class="scrolly" id="mito2" data-scene="mito2">
+    <div class="scrolly__graphic">
+      <div class="graphic" aria-hidden="true"></div>
+    </div>
+    <div class="scrolly__steps">
+      <article class="step">
+        <img class="interludio" data-foto="mito2" alt="">
+        <p class="step__tag">Mito nº 2</p>
+        <h2 class="step__title">«Reservar a última hora te garantiza precios chollo»</h2>
+        <p>
+          Si aguantas hasta el final, el hotel bajará el precio: eso dice la
+          leyenda. Pero la tarifa más baja del dataset está en el extremo
+          contrario: <strong>90,6 €</strong> de media reservando con más de 200
+          días de antelación, frente a los <strong>102,7 €</strong> de las
+          reservas de menos de 30 días.
+        </p>
+      </article>
+
+      <article class="step step--verdict">
+        <p class="verdict">Mito <span class="verdict__no">desmontado</span></p>
+        <p>
+          Esperar al final no es una estrategia de precio: controlando por
+          hotel, temporada, segmento y tipo de estancia, cada mes adicional de
+          antelación se asocia a <strong>2,00 € menos por noche</strong>.
+        </p>
+
+        <p class="step__note">
+          El descuento se limita en ocasiones a la última semana: <strong>95,4 €</strong>
+          de media (mediana 88 €) frente a los <strong>104,9 €</strong> del
+          resto. Y el <em>resort</em> tienta con una mediana de
+          <strong>66 €</strong>… en plena temporada baja: se trata más de estacionalidad que de un chollo universal.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============================ MITO 3 ============================ -->
+  <section class="scrolly" id="mito3" data-scene="mito3">
+    <div class="scrolly__graphic">
+      <div class="graphic" aria-hidden="true"></div>
+    </div>
+    <div class="scrolly__steps">
+      <article class="step">
+        <img class="interludio" data-foto="mito3" alt="">
+        <p class="step__tag">Mito nº 3</p>
+        <h2 class="step__title">«Reservar directo en la web del hotel es siempre más barato que con agencias»</h2>
+        <p>
+          Ir directo, sin intermediarios, debería ser lo más barato. Los datos
+          dicen otra cosa: los turoperadores tradicionales pagan
+          <strong>86,5 €</strong> de mediana por noche, la venta directa
+          <strong>107 €</strong> y las agencias online <strong>110 €</strong>.
+        </p>
+      </article>
+
+      <article class="step step--verdict">
+        <p class="verdict">Mito <span class="verdict__no">desmontado</span></p>
+        <p>
+          Contratar «con agencia» no sale más caro: la venta directa no es la
+          más barata <em>per se</em>. Otra cosa es valorar la flexibilidad o la
+          política de cancelación, que aquí no se miden.
+        </p>
+
+        <p class="step__note">
+          Matiz: el canal agregado <em>TA/TO</em> (96 € de mediana) reúne dos
+          perfiles distintos en estos datos —agencias online (110 €) y agencias
+          y turoperadores tradicionales (86,5 €)— y su mediana se queda en
+          medio. Y parte de la diferencia son tarifas negociadas: los grupos
+          pagan <strong>70,5 €</strong> y las empresas, <strong>65 €</strong>.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Banda editorial de respiro antes del veredicto -->
+  <div class="band" aria-hidden="true">
+    <img data-foto="recepcion" alt="">
+  </div>
+
+  <!-- ============================ CIERRE ============================ -->
+  <section class="closing" id="cierre" data-scene="cierre">
+    <img class="closing__photo" data-foto="cierre" alt="">
+    <div class="closing__inner">
+      <p class="step__tag">Conclusión</p>
+      <h2 class="closing__title">El veredicto del viajero inteligente</h2>
+      <p class="closing__lead">
+        Tres creencias, tres desmentidos. No hace falta reservar a ciegas ni
+        esperar milagros de última hora: hace falta leer los datos con calma.
+      </p>
+
+      <div class="verdicts">
+        <div class="verdicts__card">
+          <p class="verdicts__myth">«Reservar con mucha antelación garantiza que harás el viaje»</p>
+          <p class="verdicts__answer">Falso. La última hora cancela un 18,9 % de las veces; por encima de 200 días, un 59,4 %.</p>
+        </div>
+        <div class="verdicts__card">
+          <p class="verdicts__myth">«Reservar a última hora te garantiza precios chollo»</p>
+          <p class="verdicts__answer">Falso como regla. El descuento real se limita a la última semana; anticiparse sale ~2,00 € más barato por noche y mes.</p>
+        </div>
+        <div class="verdicts__card">
+          <p class="verdicts__myth">«Reservar directo es SIEMPRE más barato que con agencias»</p>
+          <p class="verdicts__answer">Falso. La venta directa paga 107 € de mediana frente a los 86,5 € de los turoperadores tradicionales.</p>
+        </div>
+      </div>
+
+      <!-- Explorador final (overview → filter → details on demand) -->
+      <div class="explorer">
+        <h3 class="explorer__title">Explora los datos por tipo de hotel</h3>
+        <p class="explorer__hint">Activa un filtro y pasa el ratón por las barras para ver el detalle.</p>
+        <div class="explorer__controls" role="group" aria-label="Métrica">
+          <button class="explorer__btn explorer__btn--metric is-active" data-metrica="mediana">Tarifa mediana</button>
+          <button class="explorer__btn explorer__btn--metric" data-metrica="tasa_cancelacion">Cancelación</button>
+          <button class="explorer__btn explorer__btn--metric" data-metrica="antelacion_mediana">Antelación</button>
+          <button class="explorer__btn explorer__btn--metric" data-metrica="reservas">Volumen</button>
+        </div>
+        <div class="explorer__controls" role="group" aria-label="Filtro de hotel">
+          <button class="explorer__btn is-active" data-hotel="ambos">Ambos hoteles</button>
+          <button class="explorer__btn" data-hotel="City Hotel">City Hotel (Lisboa)</button>
+          <button class="explorer__btn" data-hotel="Resort Hotel">Resort Hotel (Algarve)</button>
+        </div>
+        <div class="explorer__stats" id="explorerStats"></div>
+        <div class="explorer__graphic graphic" aria-hidden="true"></div>
+      </div>
+
+      <!-- Rigor y limitaciones -->
+      <div class="rigor">
+        <h3 class="rigor__title">Limitaciones del análisis</h3>
+        <ul class="rigor__list">
+          <li><strong>Asociación, no causalidad.</strong> Ninguna de estas relaciones demuestra por sí sola el comportamiento o las motivaciones de los viajeros.</li>
+          <li><strong>Dos hoteles de Portugal, 2015-2017.</strong> Estos resultados no describen el mercado hotelero actual ni otros destinos.</li>
+          <li><strong>Las relaciones son descriptivas, no experimentales.</strong> Podrían tener en cuenta factores no medidos.</li>
+        </ul>
+        <p class="rigor__source">
+          Fuente: análisis exploratorio del dataset <em>Hotel Booking Demand</em>
+          (Antonio, de Almeida y Nunes, 2019) — 119.390 reservas; 117.395
+          tras la limpieza del análisis. Todas las cifras de este reportaje
+          proceden de ese análisis.
+        </p>
+      </div>
+    </div>
+    <footer class="footer">
+      <p>«Cazadores de mitos viajeros» · Reportaje visual con D3.js · Datos: Hotel Booking Demand (2015-2017)</p>
+    </footer>
+  </section>
+
+  <!-- Datos (script, para que la página funcione abierta directamente) -->
+  <script src="data/datos.js"></script>
+  <!-- D3 v7 + Scrollama por CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+  <script src="https://cdn.jsdelivr.net/npm/scrollama@3"></script>
+  <!-- Utilidades y escenas -->
+  <script src="js/utils/format.js"></script>
+  <script src="js/utils/tooltip.js"></script>
+  <script src="js/scenes/portada.js"></script>
+  <script src="js/scenes/mito1.js"></script>
+  <script src="js/scenes/mito2.js"></script>
+  <script src="js/scenes/mito3.js"></script>
+  <script src="js/scenes/cierre.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
